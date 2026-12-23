@@ -1,4 +1,4 @@
-<?php $this->layout('layout-index'); ?>
+<?php $this->layout('login-layout'); ?>
 
 <section class="pui-login">
     <div class="pui-login-arte" aria-hidden="true">
